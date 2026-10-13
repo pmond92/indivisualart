@@ -35,6 +35,8 @@ export const homeContent = {
     "My story - I am always striving to create something new or different with a contemporary outlook and style.",
     "These pages will display some unique ideas",
   ],
+  contactLabel: "Contact",
+  contactEmail: "raynic1368@gmail.com",
 } as const;
 
 export const collections = {

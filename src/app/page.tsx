@@ -56,6 +56,15 @@ export default function HomePage() {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
+          <p className="mt-6 text-base leading-relaxed text-ink-soft sm:text-lg">
+            {homeContent.contactLabel} -{" "}
+            <a
+              href={`mailto:${homeContent.contactEmail}`}
+              className="text-ocean underline-offset-2 hover:underline"
+            >
+              {homeContent.contactEmail}
+            </a>
+          </p>
         </div>
       </section>
 
