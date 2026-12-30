@@ -30,10 +30,11 @@ export const navLinks = [
 ] as const;
 
 export const homeContent = {
-  aboutHeading: "About the Artist",
+  aboutHeading: "My story",
   about: [
-    "My story - I am always striving to create something new or different with a contemporary outlook and style.",
-    "These pages will display some unique ideas",
+    "I first discovered my artistic talents at Strathmore High, where I was drawn to abstract styles. After high school, I applied to do an arts degree at La Trobe University, but I couldn’t get in because I’d failed maths.",
+    "I was also very mechanically minded, so I pursued a career in electrotechnology. All the while, I loved doing arty stuff, mainly designing logos and icons for my own businesses as well as a lot of others.",
+    "Since retiring, I have pursued a more contemporary outlook where I have tried to show and create some unique ideas.",
   ],
   contactLabel: "Contact",
   contactEmail: "raynic1368@gmail.com",

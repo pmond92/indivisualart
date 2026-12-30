@@ -24,15 +24,15 @@ export default function HomePage() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgb(96_165_250/0.35),transparent_42%),radial-gradient(circle_at_80%_0%,rgb(37_99_168/0.18),transparent_40%)]"
         />
-        <div className="relative mx-auto max-w-3xl px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:px-8 lg:pb-20">
+        <div className="relative mx-auto max-w-4xl px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:px-8 lg:pb-20">
           {logo ? (
             <Image
               src={logo.src}
               alt={siteConfig.siteName}
-              width={420}
-              height={160}
-              className="mx-auto h-24 w-auto object-contain sm:h-32 md:h-36"
-              priority
+              width={780}
+              height={260}
+              className="mx-auto h-auto w-[32.4rem] max-w-full sm:w-[43.2rem] md:w-[48.6rem]"
+              preload
             />
           ) : (
             <p className="font-serif text-4xl tracking-tight text-ink sm:text-5xl">
